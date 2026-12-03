@@ -25,7 +25,7 @@ LINES = [
     "Thu 15:00 Wrists and hands: palm up, ease fingers back 15 sec each hand; "
     "finger spreads x10; eyes; sit tall, shake hands loose; breath.",
     "Fri 10:30 Posture: chin tucks x10; shoulder-blade squeezes x10; "
-    "side bend 15 sec each side; eyes; screen at eye level; breath.",
+    "seated side bend 15 sec each side; eyes; screen at eye level; breath.",
     "Sat 11:00 Full body: neck tilts 15 sec each side; "
     "shoulder rolls x10; calf stretch 15 sec each leg; eyes; stand tall; breath x8.",
     "Sun 18:00 Slow reset: repeat your favourite day; "
